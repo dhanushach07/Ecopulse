@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Makes the website responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EcoPulse - Environmental Dashboard</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style33.css">
+</head>
+
+<body>
+
+    <!-- ============================= -->
+    <!-- STEP 1: HEADER -->
+    <!-- ============================= -->
+
+    <header>
+        <h1>🌱 EcoPulse</h1>
+
+        <p>
+            Your Live Environmental Dashboard
+        </p>
+    </header>
+
+
+    <!-- ============================= -->
+    <!-- STEP 2: MAIN CONTENT -->
+    <!-- ============================= -->
+
+    <main>
+
+        <!-- ============================= -->
+        <!-- STEP 3: CITY SEARCH -->
+        <!-- ============================= -->
+
+        <section class="search-section">
+
+            <h2>Check Your City's Environment</h2>
+
+            <p>
+                Enter a city to see environmental information.
+            </p>
+
+            <div class="search-box">
+
+                <label for="city">
+                    Enter City Name
+                </label>
+
+                <input
+                    type="text"
+                    id="city"
+                    placeholder="Example: Hyderabad"
+                >
+
+                <button id="searchBtn">
+                    Check Environment
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================= -->
+        <!-- STEP 4: LOADING MESSAGE -->
+        <!-- ============================= -->
+
+        <div id="loading">
+            Loading environmental data...
+        </div>
+
+
+        <!-- ============================= -->
+        <!-- STEP 5: ERROR MESSAGE -->
+        <!-- ============================= -->
+
+        <div id="error">
+            ❌ Unable to fetch environmental data.
+        </div>
+
+
+        <!-- ============================= -->
+        <!-- STEP 6: RESULTS -->
+        <!-- ============================= -->
+
+        <section id="result">
+
+            <h2>Environmental Information</h2>
+
+            <div class="dashboard">
+
+                <!-- ============================= -->
+                <!-- WEATHER CARD -->
+                <!-- ============================= -->
+
+                <div class="card">
+
+                    <h3>☀️ Weather</h3>
+
+                    <p>
+                        Temperature:
+                        <span id="temperature">--</span> °C
+                    </p>
+
+                    <p>
+                        Humidity:
+                        <span id="humidity">--</span> %
+                    </p>
+
+                    <p>
+                        Condition:
+                        <span id="condition">--</span>
+                    </p>
+
+                </div>
+
+
+                <!-- ============================= -->
+                <!-- AIR QUALITY CARD -->
+                <!-- ============================= -->
+
+                <div class="card">
+
+                    <h3>🌍 Air Quality</h3>
+
+                    <p>
+                        AQI:
+                        <span id="aqi">--</span>
+                    </p>
+
+                    <p>
+                        Status:
+                        <span id="aqiStatus">--</span>
+                    </p>
+
+                </div>
+
+
+                <!-- ============================= -->
+                <!-- UV CARD -->
+                <!-- ============================= -->
+
+                <div class="card">
+
+                    <h3>☀️ UV Index</h3>
+
+                    <p>
+                        UV Index:
+                        <span id="uvIndex">--</span>
+                    </p>
+
+                    <p>
+                        Risk:
+                        <span id="uvRisk">--</span>
+                    </p>
+
+                </div>
+
+
+                <!-- ============================= -->
+                <!-- ECO TIP CARD -->
+                <!-- ============================= -->
+
+                <div class="card">
+
+                    <h3>🌱 Eco Tip</h3>
+
+                    <p id="ecoTip">
+                        Search for a city to receive an eco-friendly tip.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================= -->
+        <!-- STEP 7: CITY SUMMARY -->
+        <!-- ============================= -->
+
+        <section class="summary">
+
+            <h2>📍 Current Location</h2>
+
+            <p>
+                City:
+                <strong id="cityName">--</strong>
+            </p>
+
+            <p>
+                Last Updated:
+                <span id="lastUpdated">--</span>
+            </p>
+
+        </section>
+
+
+        <!-- ============================= -->
+        <!-- STEP 8: ENVIRONMENTAL TIPS -->
+        <!-- ============================= -->
+
+        <section class="tips">
+
+            <h2>🌱 Sustainable Living</h2>
+
+            <ul id="tipsList">
+
+                <li>
+                    Use public transportation whenever possible.
+                </li>
+
+                <li>
+                    Avoid unnecessary electricity consumption.
+                </li>
+
+                <li>
+                    Carry reusable water bottles and bags.
+                </li>
+
+                <li>
+                    Plant and protect trees in your community.
+                </li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+
+    <!-- ============================= -->
+    <!-- STEP 9: FOOTER -->
+    <!-- ============================= -->
+
+    <footer>
+
+        <p>
+            🌱 EcoPulse | Building a Greener Future
+        </p>
+
+    </footer>
+
+
+    <!-- ============================= -->
+    <!-- STEP 10: JAVASCRIPT -->
+    <!-- ============================= -->
+
+    <script src="script33.js"></script>
+
+</body>
+
+</html>
